@@ -33,26 +33,31 @@ The job search is built on the notion of a "pipeline" and serves as the foundati
 
 There are a finite number of problems that can explain why students are not succeeding in their search. While you will become familiar with them as you help students through a job search, look over this chart to get a sense of the kind of roadblocks students hit. In short, it all comes down to preparation and communication. Usually, it's communication - there's not much time to practice this during the course because they're focused on coding so there ends up being a lot of trial and error in the job search. 
 
-**Note** This chart assumes a base level of technical skill. The below only represents non-technical issues.
+**Note: This chart assumes a base level of technical skill. The below only represents non-technical issues.**
 
-![Pipeline Problems](http://imgur.com/Y2YOCdo)
+![Pipeline Problems](http://i.imgur.com/Y2YOCdo.jpg)
+
+###Asana
 
 All students use the program Asana to track their job search and visualize their pipeline - it is mandatory. As a career coach, you should check students' Asana very frequently (every couple days - week) to see how their pipeline is moving. As more and more students fall off the map, the frequency with which you check up on students will increase dramatically. When you do check a student's Asana, make sure your view is "All Tasks" found in the upper right hand corner of a project.
 
-![View All Tasks](http://imgur.com/8UEI4gA)
+**View all tasks:**
 
-A healthy pipeline looks like this:
+![View All Tasks](http://i.imgur.com/8UEI4gA.jpg)
 
-![Healthy Pipeline](http://imgur.com/ZtKX263)
+**A healthy pipeline looks like this:**
 
-A weak pipeline looks like this:
+![Healthy Pipeline](http://i.imgur.com/ZtKX263.jpg)
 
-![Unhealthy pipeline](http://imgur.com/7cJM6fc)
+**A weak pipeline looks like this:**
 
-A person's pipeline who is failing at the job search looks like this:
+![Unhealthy pipeline](http://i.imgur.com/7cJM6fc.jpg)
 
-![Failing pipeline](http://imgur.com/LGdOsdC)
+**A person's pipeline who is failing at the job search looks like this:**
 
+![Failing pipeline](http://i.imgur.com/LGdOsdC.jpg)
+
+The reason this student is failing is because they have a lot of checked off tasks in their pipeline. They have failed repeatedly on phone screens, coding challenges, and onsites. There is likely something wrong with their communication and lack of prep/research.
 
 ##FAQ
 
