@@ -67,12 +67,17 @@ Is one platform of applying to jobs better than others?
 
 ###Not Saying a Number
 
-"I don't know my market rate"
-"I'm not comfortable giving a range; what have you budgeted for the role?"
-"I think it would be more productive if you could start off that conversation, or we can return to it later after you've assessed my skills"
-"I apologize; I simply do not feel comfortable giving a range. Do you not have a number in mind looking at my application?"
-"You have more information than I do for what is appropriate given the company's budget and what you pay other engineers. What are your thoughts?"
-"The market rate is all over the place and I've seen numbers ranging from 75k - 150k. Where do you think I fall on that range?"
+> "I don't know my market rate"
+
+> "I'm not comfortable giving a range; what have you budgeted for the role?"
+
+> "I think it would be more productive if you could start off that conversation, or we can return to it later after you've assessed my skills"
+
+> "I apologize; I simply do not feel comfortable giving a range. Do you not have a number in mind looking at my application?"
+
+> "You have more information than I do for what is appropriate given the company's budget and what you pay other engineers. What are your thoughts?"
+
+> "The market rate is all over the place and I've seen numbers ranging from 75k - 150k. Where do you think I fall on that range?"
 
 ###Negotiation
 
@@ -164,6 +169,10 @@ function copyRowsOnCondition() {
   }
 }
 ```
+
+###Soft Skill Questions
+
+Most students can't answer [soft skill questions](https://docs.google.com/spreadsheets/d/1sxg-NOi6FlD4tuP6Pp4Sh6qlT0NQ6HkPXKByl-7KJ8k/edit#gid=0). Good to give when struggling through the program.
 
 ###Experiments to implement
 
