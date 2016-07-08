@@ -123,6 +123,48 @@ You will pick up any language you want at whatever job you wind up in if your fo
 
 If you are new to the tech industry start reading techcrunch and hacker news and anything else tech related you can get your hands on. Fully immerse yourself in the industry and get a sense of what you like that way. There are so many companies doing interesting things, you should probably think on a more macro level about particular industries (health care, ride sharing, finance) you like and passively generate a list of things you stumble upon. But I want to reiterate that 99% of your focus should be on Javascript! Go as far as you can go on the sprints, and then go further, crush the toy problems and later try to solve them in a different way, talk tech constantly, teach people what you have learned and continue to push yourself to be better than you were yesterday. This is what you should strive for :) 
 
+###Script for Interview Day
+```
+var ss=SpreadsheetApp.getActiveSpreadsheet();// some global variables
+var master = ss.getSheetByName('Copy of Form Responses 1');
+var colWidth = master.getMaxColumns();
+var colors = {1:'#FB0006',
+              2:'#E99C2D',
+              3:'#51879F',
+              4:'#467E41',
+              5:'#395F3A'};
+//master.activate();
+
+
+function copyRowsOnCondition() {
+  var data = master.getDataRange().getValues();
+  var feedback = {};
+  var headers = data[0];
+  for(n=1;n<data.length;++n){
+    if (feedback[data[n][1]]===undefined){
+      feedback[data[n][1]]=[];
+    }
+    feedback[data[n][1]].push(data[n]);
+  }
+  for(var person in feedback){
+   var newSpreadsheet = SpreadsheetApp.create(feedback[person][0][1]);
+    newSpreadsheet.appendRow(headers);
+    for(var i = 0; i < feedback[person].length; i++){
+      newSpreadsheet.appendRow(feedback[person][i])
+      for (var col = 0; col < feedback[person][i].length; col++){
+            if (col > 2 && col < 9){
+              var sheet = newSpreadsheet.getSheets()[0];
+              Logger.log(sheet);
+              sheet.getRange(i+2, col+1).setBackground(colors[feedback[person][i][col]])
+            }
+      }
+    }
+    var coloredRange = newSpreadsheet.getRange('D:I');
+    Logger.log(coloredRange);
+  }
+}
+```
+
 ###Experiments to implement
 
 - Ask students to imagine they are working at a company as an engineer. Then, ask them to write down two (depends on the size of the group) qualities that they'd like a future front-end engineer on their team to have. When everyone has responded, pool the responses, and turn them into a single document. Write "Job Requirements" at the top, then poll the group on what percentage of candidates they believe will possess all qualities on that page. Then tell them to not pay attention to job requirements.
